@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+::selection{
+  color:#F83002;
+  background-color: black;
+}
+body::-webkit-scrollbar{
+  display: none;
+}
+.line-clamp {
+  display: -webkit-box; /* Use flexbox */
+  -webkit-box-orient: vertical; /* Set the orientation */
+  -webkit-line-clamp: 2; /* Limit to 2 lines */
+  overflow: hidden; /* Hide overflow */
+  text-overflow: ellipsis; /* Add ellipsis (...) */
+}
+.detailpage_css h1{
+  font-weight: bold;
+}
+.detailpage_css h1 span{
+  font-weight: normal;
+}
